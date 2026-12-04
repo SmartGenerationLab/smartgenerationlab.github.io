@@ -121,6 +121,13 @@ h3 { font-weight: 600; letter-spacing: -0.02em; }
 .project-grid { row-gap: 48px; }
 .project-grid li { grid-column: span 4; display: flex; flex-direction: column; gap: 14px; }
 .thumb { aspect-ratio: 16 / 10; background: var(--sgl-surface) center / cover no-repeat; display: flex; align-items: flex-end; padding: 16px; font-size: 12px; letter-spacing: 0.08em; color: var(--sgl-text-muted); }
+/* 연구 결과 도식(scripts/figures.js). 채움만 — i 본문 · m 흐림 · r 룰 · a 강조 는 테마를 따르고, k* 는 고정색 */
+.thumb.fig { display: block; padding: 0; }
+.thumb.fig svg { display: block; width: 100%; height: 100%; }
+.fig .i { fill: var(--sgl-text-strong); } .fig .m { fill: var(--sgl-text-muted); } .fig .r { fill: var(--sgl-rule); } .fig .a { fill: var(--sgl-accent); }
+.fig .ki { fill: var(--sgl-ink); } .fig .kp { fill: var(--sgl-paper); } .fig .km { fill: var(--sgl-mist); } .fig .ks { fill: var(--sgl-slate-soft); }
+.fig text { font-family: var(--sgl-font); font-size: 8.5px; font-weight: 500; letter-spacing: 0.1em; fill: var(--sgl-text-muted); }
+.fig text.strong { font-size: 13px; font-weight: 600; letter-spacing: 0; fill: var(--sgl-text-strong); }
 .project-grid .meta { display: flex; justify-content: space-between; align-items: baseline; border-top: 1px solid var(--sgl-rule); padding-top: 12px; }
 .project-grid h3 { font-size: 17px; letter-spacing: -0.01em; }
 .project-grid .meta span { font-size: 12px; color: var(--sgl-text-muted); }
